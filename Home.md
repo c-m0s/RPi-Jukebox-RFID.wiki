@@ -20,6 +20,6 @@ password : raspberry
 * [ ] apt-cache search linux-headers-
 --> sudo apt-get install linux-headers-4.9 (Highest linux-headers-#)
 
-* stooded process at **lighttpd: web server for web app**
+* stopped process at **lighttpd: web server for web app**
 
 
