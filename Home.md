@@ -54,3 +54,39 @@ Open a terminal to star the RPi configuration tool.
 Select `Boot options` and then `Desktop / CLI`. The option you want to pick is `Console Autologin - Text console, automatically logged in as 'pi' user`.
 
 
+# RFID-Reader not working:
+
+Fix is here:
+
+https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/231
+
+> 
+> 
+> Hi,
+> I had the problem that my reader was listed twice:
+> 
+> ```
+> python RegisterDevice.py
+> Choose the reader from list
+> 0 HID 413d:2107
+> 1 HID 413d:2107
+> 
+> >>> from evdev import list_devices
+> >>> list_devices()
+> ['/dev/input/event1', '/dev/input/event0']
+> ```
+> 
+> The problem was, that only event0 works, but Reader.py chooses event1, because it's the first one in the list with the devices name. So I kind of fixed it by removing the break statement in Reader.py:
+> 
+> ```
+> for device in devices:
+>             if device.name == deviceName:
+>                 self.dev = device
+>                 #break
+> ```
+> 
+> I have no Idea, why the device is listed twice. But now it works and that is fine.
+
+--> Image dieser Version: 2018-12-10.
+
+
