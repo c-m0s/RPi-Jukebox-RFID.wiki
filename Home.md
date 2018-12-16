@@ -89,4 +89,28 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/231
 
 --> Image dieser Version: 2018-12-10.
 
+#Volume in Webinterface not adjustable, GPIO for Volume don't work
 
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch
+
+* Issue: I am using a USB-Sound-Device, that's the reason.
+
+
+Taken from Doku: - https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch
+> Maybe you need to change the audio iFace in the config file, too. By default it uses PCM which should work out of the box. If it does not work, try Master or Speakers. Here you can find more information on how to find the right audio iFace name in the section 'Create settings for audio playout'.
+
+> mixer_control "yourAudioIfaceNameHere" (you need to uncomment this line and change the audio iFace shortname)
+> Then you need to update mpc:
+
+> mpc update
+
+and also: https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/CONFIGURE-stretch#configAudioIFace
+
+> Troubleshooting:
+
+> Inside settings/Audio_iFace_Name is the iFace name of the sound card. By default for the RPi this would be PCM. But this does not work for every setup. If you are using phatbeat as a DAC for example, you need to change the content of Audio_iFace_Name from PCM to Master or Speaker. Other external sound cards might use different interface names. To see if PCM could work for you, type amixer sget PCM. To list all available iFace names, type amixer scontrols.
+> If one is using an audio amplifier (like the pHAT BEAT) without a physical volume limiter (like a potentiometer) your Phoniebox can get very loud "accidentally". The maximal volume can be set in settings/Max_Volume_Limit.
+> echo "PCM" > /home/pi/RPi-Jukebox-RFID/settings/Audio_iFace_Name
+> echo "3" > /home/pi/RPi-Jukebox-RFID/settings/Audio_Volume_Change_Step
+> echo "100" > /home/pi/RPi-Jukebox-RFID/settings/Max_Volume_Limit
+> echo "0" > /home/pi/RPi-Jukebox-RFID/settings/Idle_Time_Before_Shutdown
