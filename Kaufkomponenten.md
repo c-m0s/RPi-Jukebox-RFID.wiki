@@ -8,3 +8,17 @@
 
 Aber besser:
 * [ ] 
+
+# Bedienelemente
+
+* [ ] [SparkFun Concave punch button for Arcade machine games](https://eckstein-shop.de/SparkFun-Concave-puch-button-for-Arcade-machine-games-green) Bauen sehr tief, sind aber superrobust.
+
+![](https://eckstein-shop.de/media/image/product/9621/md/sparkfun-concave-puch-button-for-arcade-machine-games-green.jpg) 
+![](https://eckstein-shop.de/media/image/product/9621/md/sparkfun-concave-puch-button-for-arcade-machine-games-green~2.jpg)
+
+# Schnittstellen
+
+* [ ] Micro-USB
+
+* [ ] [Adafruit Perma-Proto HAT for Pi Mini Kit - No EEPROM](https://eckstein-shop.de/Adafruit-Perma-Proto-HAT-for-Pi-Mini-Kit-No-EEPROM)
+![](https://eckstein-shop.de/media/image/product/8670/lg/adafruit-perma-proto-hat-for-pi-mini-kit-no-eeprom~5.jpg)
