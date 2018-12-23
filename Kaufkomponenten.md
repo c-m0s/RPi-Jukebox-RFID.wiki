@@ -6,8 +6,12 @@
 # RFiD-Reader
 * [ ] 
 
-Aber besser:
-* [ ] 
+Aber besser (laut GIT, noch nicht selbst getestet):
+* [ ] [Neuftech USB RFID Reader ID Kartenlesegerät](https://www.amazon.de/dp/B018OYOR3E/ref=cm_sw_em_r_mt_dp_U_jhZhCbVT9F629), Amazon, 11,59 EUR
+
+# externe Soundkarte
+
+* [ ] [CSL - Externe USB Soundkarte mit Virtual Surround Sound, Plug & Play](https://www.amazon.de/dp/B00C7LXUDY/ref=cm_sw_em_r_mt_dp_U_seZhCb4G5WNWF) Amazon, 6,25 EUR
 
 # Bedienelemente
 
@@ -18,7 +22,7 @@ Aber besser:
 
 # Schnittstellen
 
-* [ ] Micro-USB
+* [ ] Micro-USB [Adafruit Panel Mount Extension USB Cable - Micro B Male to Micro B Female [ADA3258]](https://www.amazon.de/dp/B0718XQPGB/ref=cm_sw_em_r_mt_dp_U_6iZhCb1MFNDNW) Amazon, 3,93 EUR -alt: [Adafruit](https://www.adafruit.com/product/3258)
 
 * [ ] [Adafruit Perma-Proto HAT for Pi Mini Kit - No EEPROM](https://eckstein-shop.de/Adafruit-Perma-Proto-HAT-for-Pi-Mini-Kit-No-EEPROM)
 ![](https://eckstein-shop.de/media/image/product/8670/lg/adafruit-perma-proto-hat-for-pi-mini-kit-no-eeprom~5.jpg)
