@@ -76,7 +76,7 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/231
 > ['/dev/input/event1', '/dev/input/event0']
 > ```
 > 
-> The problem was, that only event0 works, but Reader.py chooses event1, because it's the first one in the list with the devices name. So I kind of fixed it by removing the break statement in Reader.py:
+> The problem was, that only event0 works, but RPi-Jukebox-RFID/scripts/Reader.py chooses event1, because it's the first one in the list with the devices name. So I kind of fixed it by removing the break statement in Reader.py:
 > 
 > ```
 > for device in devices:
