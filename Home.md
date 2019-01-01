@@ -8,6 +8,8 @@ How to rotate the screen on a Raspberry Pi 3
     3 - add the line: display_rotate=3.
     4 - Press ctrl + o to save and ctrl + x to exit the file.
 
+`displayx_rotate=3` bedeutet [cv](clockvise) 90 degrees
+
 
 
 # Installation
