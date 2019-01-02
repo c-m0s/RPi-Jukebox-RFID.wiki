@@ -6,7 +6,7 @@
 # RFiD-Reader
 * [ ] 
 
-Aber besser (laut GIT, noch nicht selbst getestet):
+Aber besser (laut GIT, und selbst getestet):
 * [ ] [Neuftech USB RFID Reader ID Kartenlesegerät](https://www.amazon.de/dp/B018OYOR3E/ref=cm_sw_em_r_mt_dp_U_jhZhCbVT9F629), Amazon, 11,59 EUR
 
 # externe Soundkarte
@@ -15,7 +15,7 @@ Aber besser (laut GIT, noch nicht selbst getestet):
 
 # Bedienelemente
 
-* [ ] [SparkFun Concave punch button for Arcade machine games](https://eckstein-shop.de/SparkFun-Concave-puch-button-for-Arcade-machine-games-green) Bauen sehr tief, sind aber superrobust.
+* [ ] [SparkFun Concave punch button for Arcade machine games](https://eckstein-shop.de/SparkFun-Concave-puch-button-for-Arcade-machine-games-green) Bauen sehr tief, sind aber super robust.
 
 ![](https://eckstein-shop.de/media/image/product/9621/md/sparkfun-concave-puch-button-for-arcade-machine-games-green.jpg) 
 ![](https://eckstein-shop.de/media/image/product/9621/md/sparkfun-concave-puch-button-for-arcade-machine-games-green~2.jpg)
