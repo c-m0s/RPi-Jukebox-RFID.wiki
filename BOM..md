@@ -1,4 +1,4 @@
-| Item                          | Description                                                                                                 | Vendor   | EUR     | Quantity | Sum     | 
+|             Item              |                     Description                                                                             |  Vendor  |   EUR   | Quantity | Sum    | 
 |:------------------------------|:-----------------------------------------------------------------------------------------------------------|:--------:|--------:|:--------:|--------:| 
 |                               |                                                                                                             |          |         |          |         | 
 | Raspberry Pi 3                | Raspberry Pi 3 Model B ARM-Cortex-A53 4x 1,2GHz, 1GB RAM, WLAN, Bluetooth, LAN, 4x USB                      | Amazon   | 31,49   | 1        | 31,49   | 
