@@ -6,7 +6,7 @@
 | PC-Speaker Logitech           | Logitech Z120 Notebook-Lautsprecher 2.0 (mit 3,5 mm USB-Stromversorgung) schwarz/silver                     | Amazon   | 16,99   | 1        | 16,99   | 
 | USB-Soundkarte                | Externe USB Soundkarte mit Virtual Surround Sound, Plug & Play                                              | Amazon   | 6,25    | 1        | 6,25    | 
 | RFID-Reader                   | Neuftech USB RFID Reader ID Kartenlesegerät Kartenleser Kontaktlos Card Reader für EM4100                   | Amazon   | 12,95   | 1        | 12,95   | 
-| RFID-Cards, 50Stk.            | 125 KHz EM4100                                                                                                            | Amazon   | 13,00   | 1        | 13,00   | 
+| RFID-Cards, 50Stk.            | RFID-Cards, 50Stk., 125 KHz EM4100                                                                                                            | Amazon   | 13,00   | 1        | 13,00   | 
 | _Bedienknöpfe_                  |                                                                                                             |          |         |          |     | 
 |   Ein/Aus-Schalter              | WINOMO 16mm 12V Druckschalter Schalter Druckknopf Metall LED Ein-Ausschalter Drucktaster für Auto KFZ (Rot) | Amazon   | 6,99    | 1        | 6,99    | 
 |   PunchButtons                  | SparkFun Concave puch button for Arcade machine games                                                       | Eckstein | 2,50    | 3        | 7,50    | 
