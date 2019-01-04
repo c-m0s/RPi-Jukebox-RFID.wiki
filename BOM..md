@@ -2,7 +2,7 @@
 |:------------------------------|:-----------------------------------------------------------------------------------------------------------|:--------:|--------:|:--------:|--------:| 
 |                               |                                                                                                             |          |         |          |         | 
 | Raspberry Pi 3                | Raspberry Pi 3 Model B ARM-Cortex-A53 4x 1,2GHz, 1GB RAM, WLAN, Bluetooth, LAN, 4x USB                      | Amazon   | 31,49   | 1        | 31,49   | 
-| microSD Card 16GB             |                                                                                                             | Amazon   | 7,99    | 1        | 7,99    | 
+| microSD Card             | microSDHC Card, 16GB, Class 10,                                                                                                            | Amazon   | 7,99    | 1        | 7,99    | 
 | PC-Speaker Logitech           | Logitech Z120 Notebook-Lautsprecher 2.0 (mit 3,5 mm USB-Stromversorgung) schwarz/silver                     | Amazon   | 16,99   | 1        | 16,99   | 
 | USB-Soundkarte                | Externe USB Soundkarte mit Virtual Surround Sound, Plug & Play                                              | Amazon   | 6,25    | 1        | 6,25    | 
 | RFID-Reader                   | Neuftech USB RFID Reader ID Kartenlesegerät Kartenleser Kontaktlos Card Reader für EM4100                   | Amazon   | 12,95   | 1        | 12,95   | 
