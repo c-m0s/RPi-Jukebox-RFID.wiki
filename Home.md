@@ -1,6 +1,7 @@
 Welcome to the RPi-Jukebox-RFID wiki!
 #General
 
+## Rotate Screen on RPi
 How to rotate the screen on a Raspberry Pi 3
 
     1 - sudo nano /boot/config.txt.
