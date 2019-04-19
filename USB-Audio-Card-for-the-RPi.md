@@ -46,6 +46,30 @@ Alles im KApitel "Audio is not woerking,hat gereicht, um meine USB-Soundkarte zu
 
 > $ sudo reboot
 
+Register your USB device for the Phoniebox
+
+Now we know a lot about the RFID reader attached to our RPi. In order to use it as a controller for our Phoniebox, the software needs to know which device to listen to.
+
+To register your device, go to the directory containing all the scripts and run the file RegisterDevice.py.
+
+cd /home/pi/RPi-Jukebox-RFID/scripts/
+python2 RegisterDevice.py
+
+This will bring up a list of one or more devices. Spot the device you are using as a RFID reader, type the number (in this case 2) and hit Enter.
+
+Choose the reader from list
+0 Chicony USB Keyboard
+1 Chicony USB Keyboard
+2 Sycreader USB Reader
+3 Logitech USB-PS/2 Optical Mouse 
+
+You can check if your device was registered properly by taking a look inside the file that was just generated, called deviceName.txt.
+
+cat deviceName.txt
+
+Now your Phoniebox knows which device to listen to when you are swiping your cards or keyrings.
+
+
 
 Was ich nicht nachvollziehen konnte ist die Ergänzung:
 
